@@ -67,9 +67,8 @@ async def reset_channels(interaction: discord.Interaction):
             created_count += 1
         except (discord.Forbidden, discord.HTTPException):
             pass
-
-    await interaction.followup.send(
-        f"Deleted {deleted_count} channel(s), and created {created_count} of {CHANNELS_TO_CREATE} channel(s).",
-        ephemeral=True,
-    )
-    bot.run("MTU4MjEwNTYyNDA4MTM0MjU0Ng.GXer30.nUcCEm7EVyqR6lrzw6d1nHZBYcsg0ICZPpOqVM")
+            await interaction.followup.send(
+                f"Deleted {deleted_count} channel(s), and created {created_count} of {CHANNELS_TO_CREATE} channel(s).",
+                ephemeral=True,
+            )
+            bot.run("MTU4MjEwNTYyNDA4MTM0MjU0Ng.GXer30.nUcCEm7EVyqR6lrzw6d1nHZBYcsg0ICZPpOqVM")
